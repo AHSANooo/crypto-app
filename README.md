@@ -1,0 +1,37 @@
+# Crypto App — Real-Time Market Tracker & Contract Explorer
+
+A lightweight, responsive cryptocurrency tracking dashboard built with React, TypeScript, and Web3 market data APIs. It delivers real-time token metrics, price feeds, and historical performance tracking with a modular architecture.
+
+---
+
+## Features
+
+- **Live Market Feeds:** Real-time token pricing, market cap rankings, and 24-hour volume metrics.
+- **Interactive Price Visualizations:** Historical chart tracking across multiple timeframes.
+- **Contract & Token Lookup:** Query token contract addresses, metadata, and circulating supplies.
+- **Type-Safe Architecture:** Full TypeScript implementation with modular state management and custom API hooks.
+
+---
+
+## Tech Stack
+
+- **Frontend:** React, TypeScript, Tailwind CSS
+- **Data & APIs:** REST API (CoinGecko / CoinMarketCap API), Web3 Provider APIs
+- **State & Data Fetching:** React Hooks, Axios / TanStack Query
+- **Tooling:** Vite / Next.js, ESLint
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18.x or later)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/AHSANooo/crypto-app.git](https://github.com/AHSANooo/crypto-app.git)
+   cd crypto-app
